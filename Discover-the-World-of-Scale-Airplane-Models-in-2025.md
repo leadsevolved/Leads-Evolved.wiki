@@ -1,5 +1,5 @@
 In a world increasingly driven by digital experiences, there’s still something magical about holding a meticulously crafted object in your hands. That’s exactly what makes scale airplane models so special — they bridge the gap between aviation passion, artistic craftsmanship, and timeless storytelling.
-At modelworksdirect.com, we specialize in building stunning, handcrafted [Scale Airplane Models](https://modelworksdirect.com/blog/scale-airplane-models/) tailored to your preferences. Whether you’re a pilot, a collector, or simply fascinated by aviation history, these miniature masterpieces offer a unique way to preserve and display your passion.
+We specialize in building stunning, handcrafted [Scale Airplane Models](https://modelworksdirect.com/blog/scale-airplane-models/) tailored to your preferences. Whether you’re a pilot, a collector, or simply fascinated by aviation history, these miniature masterpieces offer a unique way to preserve and display your passion.
 
 ## What Are Scale Airplane Models?
 Scale airplane models are accurate, miniature replicas of real aircraft, created in various ratios — like 1:72, 1:48, or 1:18 — to match the size and detail you want. From classic WWII fighter planes to modern commercial jets and helicopters, these models serve many purposes: display, education, collecting, or gifting.
@@ -7,7 +7,7 @@ They come in different materials, including:
 * Wood (especially mahogany for premium builds)
 * Plastic (for hobby kits)
 * Resin or die-cast metal (for durable finishes)
-At modelworksdirect.com, we specialize in custom-built wooden scale airplane models made to order.
+We specialize in custom-built wooden scale airplane models made to order.
 
 ## Why Scale Airplane Models Are Trending in 2025
 As we move deeper into 2025, more people are turning to tactile, meaningful items that connect them to real experiences. Scale aircraft models are rising in popularity due to:
@@ -28,7 +28,7 @@ These models appeal to a diverse audience:
 Whether it’s a Boeing 747 or a Spitfire, every model tells a story.
 
 ## Types of Aircraft You Can Get as a Scale Model
-At modelworksdirect.com, we create fully customized aircraft models. You choose the scale, style, markings, and finish.
+We create fully [customized aircraft models](https://modelworksdirect.com/). You choose the scale, style, markings, and finish.
 We build:
 * Military jets and bombers – F-16, F/A-18, B-52, A-10, and more
 * World War classics – P-51 Mustang, Spitfire, Messerschmitt
@@ -48,8 +48,8 @@ Popular options include:
 * Landing gear and props – Choose static or movable parts
 We bring museum-quality precision to every project, whether it’s a 1:200 airliner or a 1:18 fighter jet.
 
-## Why Choose Handcrafted Models from modelworksdirect.com?
-Many mass-produced models are made from plastic molds with limited customization. At modelworksdirect.com, every scale airplane model is hand-carved, hand-painted, and custom-built to reflect your exact vision.
+## Why Choose Handcrafted Models?
+Many mass-produced models are made from plastic molds with limited customization. Every scale airplane model is hand-carved, hand-painted, and custom-built to reflect your exact vision.
 Why our customers love us:
 * One-of-a-kind designs
 * Expert craftsmanship from aviation specialists
@@ -85,7 +85,4 @@ Our wooden models are built to last — and with proper care, they’ll remain d
 
 ## Final Thoughts
 In 2025, scale airplane models continue to inspire collectors, aviation fans, and history lovers. More than just replicas, they’re tangible stories — frozen in time, carved in wood, and built to last.
-Whether you want a replica of a military jet you flew, a commercial plane you admire, or a one-of-a-kind display piece for your office, modelworksdirect.com brings your vision to life with unmatched craftsmanship and care.
-
-### Ready to start your custom aircraft project?
-Explore handcrafted scale airplane models at [modelworksdirect.com](https://www.modelworksdirect.com/) and bring your aviation passion to life — in perfect scale.
+Whether you want a replica of a military jet you flew, a commercial plane you admire, or a one-of-a-kind display piece for your office, we brings your vision to life with unmatched craftsmanship and care.
